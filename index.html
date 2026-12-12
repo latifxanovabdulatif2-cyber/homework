@@ -1,0 +1,66 @@
+ 
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOMB ARENA 3D BRICK</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+  <header>
+    <div class="logo">💣 BOMB ARENA</div>
+    <div class="edition">3D BRICK EDITION</div>
+  </header>
+
+  <div class="stats">
+    <div>❤️ JON <b id="lives">3</b></div>
+    <div>⭐ BALL <b id="score">0</b></div>
+    <div>🏆 LEVEL <b id="level">1</b></div>
+    <div>🤖 ROBOT <b id="robots">3</b></div>
+  </div>
+
+  <main>
+    <canvas id="game" width="720" height="528"></canvas>
+
+    <div id="screen">
+      <div class="start-card">
+        <div class="bomb-icon">💣</div>
+        <h1 id="screenTitle">BOMB ARENA</h1>
+        <p id="screenText">3D BRICK BATTLE</p>
+        <button id="startButton">O'YINNI BOSHLASH ▶</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="bottom-panel">
+    <div class="instructions">
+      <span>W A S D</span> yoki <span>⬅ ⬆ ⬇ ➡</span> — yurish
+      <br>
+      <span>SPACE</span> — bomba qo‘yish
+    </div>
+    <button id="pauseButton">Ⅱ PAUSE</button>
+  </div>
+
+  <div class="mobile-controls">
+    <div class="arrows">
+      <button data-dir="up">▲</button>
+      <div>
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+    <button id="mobileBomb">💣</button>
+  </div>
+
+  <footer>CYBER ARENA © 2026 | BRICK WAR</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
